@@ -8,3 +8,7 @@ fp-info-cache
 .history/
 .history_trim/
 _autosave-*
+
+# KiCad et historique local
+*.lck
+~*.lck
