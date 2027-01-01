@@ -8,3 +8,5 @@ fp-info-cache
 .history/
 .history_trim/
 _autosave-*
+*.lck
+~*.lck
